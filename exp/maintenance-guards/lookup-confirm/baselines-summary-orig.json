@@ -1,0 +1,190 @@
+{
+  "requests": 96,
+  "definitions": 26,
+  "k": 8,
+  "repeats": 2,
+  "model": "deepseek-flash",
+  "embedding": "BAAI/bge-m3",
+  "embedding_seconds_all": 22.9,
+  "gold_sizes": {
+    "2": 18,
+    "1": 61,
+    "0": 17
+  },
+  "N": {
+    "n": 96,
+    "exact": 40,
+    "wrong": 11,
+    "partial": 0,
+    "miss": 45,
+    "exact_rate": 0.417,
+    "exact_multi": "4/18",
+    "exact_single": "22/61",
+    "exact_absent": "14/17"
+  },
+  "E": {
+    "best_threshold": 0.4994,
+    "n": 96,
+    "exact": 59,
+    "wrong": 24,
+    "partial": 11,
+    "miss": 2,
+    "exact_rate": 0.615,
+    "exact_multi": "0/18",
+    "exact_single": "53/61",
+    "exact_absent": "6/17",
+    "exact_no_threshold": 53
+  },
+  "En": {
+    "best_threshold": 0.7058,
+    "n": 96,
+    "exact": 52,
+    "wrong": 24,
+    "partial": 11,
+    "miss": 9,
+    "exact_rate": 0.542,
+    "exact_multi": "0/18",
+    "exact_single": "45/61",
+    "exact_absent": "7/17",
+    "exact_no_threshold": 48
+  },
+  "L": {
+    "n": 192,
+    "exact": 190,
+    "wrong": 2,
+    "partial": 0,
+    "miss": 0,
+    "exact_rate": 0.99,
+    "exact_multi": "36/36",
+    "exact_single": "120/122",
+    "exact_absent": "34/34",
+    "prompt_tokens_mean": 1317,
+    "completion_tokens_mean": 217,
+    "seconds_mean": 2.16,
+    "seconds_p50": 1.78,
+    "seconds_p95": 3.61,
+    "exact_per_repeat": [
+      95,
+      95
+    ]
+  },
+  "R": {
+    "n": 192,
+    "exact": 188,
+    "wrong": 3,
+    "partial": 1,
+    "miss": 0,
+    "exact_rate": 0.979,
+    "exact_multi": "35/36",
+    "exact_single": "121/122",
+    "exact_absent": "32/34",
+    "prompt_tokens_mean": 556,
+    "completion_tokens_mean": 204,
+    "seconds_mean": 2.01,
+    "seconds_p50": 1.72,
+    "seconds_p95": 3.56,
+    "exact_per_repeat": [
+      93,
+      95
+    ]
+  },
+  "C": {
+    "n": 192,
+    "exact": 172,
+    "wrong": 3,
+    "partial": 0,
+    "miss": 17,
+    "exact_rate": 0.896,
+    "exact_multi": "33/36",
+    "exact_single": "107/122",
+    "exact_absent": "32/34",
+    "prompt_tokens_mean": 244,
+    "completion_tokens_mean": 727,
+    "seconds_mean": 5.23,
+    "seconds_p50": 4.49,
+    "seconds_p95": 11.24,
+    "exact_per_repeat": [
+      86,
+      86
+    ]
+  },
+  "Ca": {
+    "n": 192,
+    "exact": 162,
+    "wrong": 1,
+    "partial": 3,
+    "miss": 26,
+    "exact_rate": 0.844,
+    "exact_multi": "30/36",
+    "exact_single": "99/122",
+    "exact_absent": "33/34",
+    "prompt_tokens_mean": 309,
+    "completion_tokens_mean": 881,
+    "seconds_mean": 6.34,
+    "seconds_p50": 4.87,
+    "seconds_p95": 16.58,
+    "exact_per_repeat": [
+      83,
+      79
+    ]
+  },
+  "recall_at_k": "96/96",
+  "exact_by_kind": {
+    "N": {
+      "absent": "14/17",
+      "ambiguous_word": "0/4",
+      "facet": "3/18",
+      "name": "23/23",
+      "nearmiss": "0/7",
+      "synonym": "0/27"
+    },
+    "E": {
+      "absent": "6/17",
+      "ambiguous_word": "0/4",
+      "facet": "13/18",
+      "name": "19/23",
+      "nearmiss": "5/7",
+      "synonym": "16/27"
+    },
+    "En": {
+      "absent": "7/17",
+      "ambiguous_word": "0/4",
+      "facet": "9/18",
+      "name": "20/23",
+      "nearmiss": "4/7",
+      "synonym": "12/27"
+    },
+    "L": {
+      "absent": "34/34",
+      "ambiguous_word": "8/8",
+      "facet": "34/36",
+      "name": "46/46",
+      "nearmiss": "14/14",
+      "synonym": "54/54"
+    },
+    "R": {
+      "absent": "32/34",
+      "ambiguous_word": "7/8",
+      "facet": "36/36",
+      "name": "46/46",
+      "nearmiss": "13/14",
+      "synonym": "54/54"
+    },
+    "C": {
+      "absent": "32/34",
+      "ambiguous_word": "6/8",
+      "facet": "32/36",
+      "name": "41/46",
+      "nearmiss": "12/14",
+      "synonym": "49/54"
+    },
+    "Ca": {
+      "absent": "33/34",
+      "ambiguous_word": "6/8",
+      "facet": "30/36",
+      "name": "36/46",
+      "nearmiss": "11/14",
+      "synonym": "46/54"
+    }
+  }
+}

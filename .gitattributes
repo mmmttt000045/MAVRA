@@ -1,0 +1,8 @@
+# Shell scripts must keep LF line endings across platforms.
+*.sh text eol=lf
+
+# Compressed archives and vector figures are binary files.
+*.gz binary
+*.tgz binary
+*.pdf -text
+*.pdf binary

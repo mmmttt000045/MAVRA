@@ -1,0 +1,35 @@
+{
+  "first": {
+    "direct_rate": 0.771,
+    "direct_precision": 0.986,
+    "refer": 22,
+    "refer_usable": 22,
+    "alias_hits": 0,
+    "usable_rate": 0.99,
+    "seconds_mean": 0.1844,
+    "seconds_p95": 0.238
+  },
+  "repeat": {
+    "direct_rate": 0.958,
+    "direct_precision": 1.0,
+    "refer": 4,
+    "refer_usable": 4,
+    "alias_hits": 79,
+    "usable_rate": 1.0,
+    "seconds_mean": 0.0334,
+    "seconds_p95": 0.2225
+  },
+  "runs": [
+    "ft/base-dc-xl-s13",
+    "ft/base-dc-xl-s14",
+    "ft/base-dc-xl-s15"
+  ],
+  "band": [
+    0.1,
+    0.9
+  ],
+  "sigma": 0.6,
+  "k": 8,
+  "aliases": 79,
+  "device": "cuda"
+}

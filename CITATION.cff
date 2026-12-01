@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use MAVRA or its evaluation benchmarks in your research, please cite the PVLDB paper below."
+title: "MAVRA: Sharing and Maintaining Executable Knowledge for Data Agents"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/mmmttt000045/MAVRA"
+url: "https://github.com/mmmttt000045/MAVRA"
+authors:
+  - family-names: Ming
+    given-names: Tai
+    affiliation: Renmin University of China
+  - family-names: Zhao
+    given-names: Zhanhao
+    affiliation: Renmin University of China
+  - family-names: Zhang
+    given-names: Xinyi
+    affiliation: Renmin University of China
+  - family-names: Lu
+    given-names: Wei
+    affiliation: Renmin University of China
+preferred-citation:
+  type: article
+  title: "MAVRA: Sharing and Maintaining Executable Knowledge for Data Agents"
+  authors:
+    - family-names: Ming
+      given-names: Tai
+      affiliation: Renmin University of China
+    - family-names: Zhao
+      given-names: Zhanhao
+      affiliation: Renmin University of China
+    - family-names: Zhang
+      given-names: Xinyi
+      affiliation: Renmin University of China
+    - family-names: Lu
+      given-names: Wei
+      affiliation: Renmin University of China
+  journal: "Proceedings of the VLDB Endowment"
+  volume: 20
+  issue: 1
+  year: 2027
+  url: "https://github.com/mmmttt000045/MAVRA"
